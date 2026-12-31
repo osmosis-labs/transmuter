@@ -8,14 +8,14 @@ A CosmWasm contract for X:Y swapping between multiple tokens with no fees.
 
 | Version | Network       | Code Id                                                             |
 | ------- | ------------- | ------------------------------------------------------------------- |
-| `1.0.0` | `osmo-test-5` | [`3084`](https://celatone.osmosis.zone/osmo-test-5/codes/3084/info) |
-|         | `osmosis-1`   | [`148`](https://celatone.osmosis.zone/osmosis-1/codes/148/info)     |
-| `2.0.0` | `osmo-test-5` | [`4643`](https://celatone.osmosis.zone/osmo-test-5/codes/4643/info) |
-|         | `osmosis-1`   | [`254`](https://celatone.osmosis.zone/osmosis-1/codes/254/info)     |
-| `3.0.0` | `osmo-test-5` | [`8319`](https://celatone.osmosis.zone/osmo-test-5/codes/8319)      |
-|         | `osmosis-1`   | [`814`](https://celatone.osmosis.zone/osmosis-1/codes/814)          |
-| `3.2.0` | `osmo-test-5` | [`11749`](https://celatone.osmosis.zone/osmo-test-5/codes/11749)      |
-|         | `osmosis-1`   | [`996`](https://celatone.osmosis.zone/osmosis-1/codes/996)          |
+| `1.0.0` | `osmo-test-5` | `3084`                                                              |
+|         | `osmosis-1`   | `148`                                                               |
+| `2.0.0` | `osmo-test-5` | `4643`                                                              |
+|         | `osmosis-1`   | `254`                                                               |
+| `3.0.0` | `osmo-test-5` | `8319`                                                              |
+|         | `osmosis-1`   | `814`                                                               |
+| `3.2.0` | `osmo-test-5` | `11749`                                                               |
+|         | `osmosis-1`   | `996`                                                               |
 
 ## Overview
 
